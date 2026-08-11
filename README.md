@@ -1,3 +1,5 @@
+
+
 # grok-plugin-claude-code
 
 A lightweight [Claude Code](https://claude.com/claude-code) plugin that lets you
@@ -83,9 +85,12 @@ Routing flags (stripped before the task text reaches Grok):
 plugins/grok-cc/                     # the plugin itself
   .claude-plugin/plugin.json
   agents/grok-rescue.md
-  commands/{setup,rescue}.md
-  skills/grok-cli-runtime/SKILL.md
+  commands/{adversarial-review,review,rescue,setup}.md
+  hooks/hooks.json
   scripts/grok-companion.mjs
+  skills/grok-cli-runtime/SKILL.md
+  skills/grok-prompting/SKILL.md
+  skills/grok-result-handling/SKILL.md
 ```
 
 ## License
